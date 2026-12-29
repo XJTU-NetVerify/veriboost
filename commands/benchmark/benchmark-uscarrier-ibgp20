@@ -4,7 +4,7 @@ add-batfish-option loglevel fatal
 add-batfish-option initinfo false
 
 init-snapshot dataset/bgp/uscarrier uscarrier-veriboost
-get smt-benchmark-properties benchmark=true, networkType=0, topologyPath="ibgp/uscarrier20", guided=false, prune=true, number=1
+get smt-benchmark-properties benchmark=true, networkType=0, topologyPath="ibgp/uscarrier20", guided=false, prune=true, number=25
 
 init-snapshot dataset/bgp/uscarrier uscarrier-minesweeper
-get smt-benchmark-properties benchmark=true, networkType=0, topologyPath="ibgp/uscarrier20", guided=false, prune=false, number=1
+get smt-benchmark-properties benchmark=true, networkType=0, topologyPath="ibgp/uscarrier20", guided=false, prune=false, number=25
