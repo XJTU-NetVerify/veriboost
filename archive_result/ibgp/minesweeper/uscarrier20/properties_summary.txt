@@ -1,0 +1,53 @@
+Running ********************* 	
+The following are unverified : 	
+Numb of k = 1: 	188
+Time of k = 1: 	3870.052
+Aver of k = 1: 	20.585382978723406
+Numb of k = 2: 	238
+Time of k = 2: 	8551.858
+Aver of k = 2: 	35.93217647058824
+Numb of k = 3: 	288
+Time of k = 3: 	14350.563
+Aver of k = 3: 	49.82834375
+
+The following are verified : 	
+Numb of k = 1: 	112
+Time of k = 1: 	3188.697
+Aver of k = 1: 	28.47050892857143
+Numb of k = 2: 	62
+Time of k = 2: 	7975.466
+Aver of k = 2: 	128.63654838709678
+Numb of k = 3: 	12
+Time of k = 3: 	5609.294
+Aver of k = 3: 	467.4411666666667
+
+Estimating ********************* 	
+The following are unverified : 	
+Numb of k = 1: 	19174
+Time of k = 1: 	394704.1332340425
+Aver of k = 1: 	20.585382978723402
+Numb of k = 2: 	29594
+Time of k = 2: 	1063376.8304705883
+Aver of k = 2: 	35.93217647058824
+Numb of k = 3: 	30096
+Time of k = 3: 	1499633.8335
+Aver of k = 3: 	49.82834375
+
+The following are verified : 	
+Numb of k = 1: 	10928
+Time of k = 1: 	311125.7215714285
+Aver of k = 1: 	28.470508928571427
+Numb of k = 2: 	508
+Time of k = 2: 	65347.36658064516
+Aver of k = 2: 	128.63654838709678
+Numb of k = 3: 	6
+Time of k = 3: 	2804.647
+Aver of k = 3: 	467.4411666666667
+
+Details ********************* 	
+Time of Minc : 	0.0
+Time of Prun : 	0.0
+Time of Comp : 	0.0
+Numb of Orgi : 	0.0
+Numb of Prun : 	0.0
+Numb of Comp : 	0.0
